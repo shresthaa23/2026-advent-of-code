@@ -37,9 +37,6 @@ def main():
     trees = read_file()
     count, squares = count_normal_squares(trees)
 
-    
-
-
     print(count)
     print(squares)
     
